@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css?family=Michroma&display=swap");
+
+
+body {
+    font-family: Michroma, serif;
+    background: linear-gradient(90deg, rgb(8, 8, 158), rgb(19, 18, 18) 100%);
+}
+
+p {
+    color: aquamarine;
+}
+
+.nav-link {
+    color: aquamarine;
+}
+
+.navbar-nav .nav-link.active {
+    color: rgb(189, 192, 191);
+}
+
+.navbar-brand img{
+    width: 40px;
+}
+
+.navbar-toggler {
+    background-color: rgb(189, 192, 191);
+}
+
+.sidebar {
+    color: aquamarine;
+    background: linear-gradient(90deg, rgb(8, 8, 158), rgb(19, 18, 18) 100%);
+}
+
+.card {
+    background: linear-gradient(270deg, rgb(8, 8, 158), rgb(19, 18, 18) 100%);
+     color: rgb(189, 192, 191);
+}
+
+.card a {
+    text-decoration: none;
+    color: rgb(189, 192, 191);
+}
+
+.slide-text,
+.footer-text {
+    color: aquamarine;
+    margin: auto auto;
+}
+
+footer,
+.btn-outline-primary {
+    border-top: 1px solid black
+    ;
+    background: linear-gradient(90deg, rgb(8, 8, 158), rgb(19, 18, 18) 100%);
+}
+
+.media-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 755px) {
+    .carousel-indicators {
+        display: none;
+    }
+}
+
+
+.call-anime {
+    animation: myAnim 2s ease 0s infinite normal forwards;
+}
+
+@keyframes myAnim {
+    0%,
+    100% {
+        transform: translateX(0%);
+        transform-origin: 50% 50%;
+    }
+
+    15% {
+        transform: translateX(-30%) rotate(-6deg);
+    }
+
+    30% {
+        transform: translateX(15px) rotate(6deg);
+    }
+}
